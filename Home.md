@@ -1,16 +1,17 @@
-Welcome to the IoT Hackathon Wiki!
+###Welcome to the IoT Hackathon Wiki!###
 
+##Table of Contents##
 
-Project goal
+[[Project Goal|Project Goal]]
 
-Service design
+[[Service Design|Service Design]]
 
-Organization
+[[Organization|Organization]]
 
-MVP
+[[MVP|MVP]]
 
-Architecture
+[[Architecture|Architecture]]
 
-Implementation
+[[Implementation|Implementation]]
 
-IoT Methods
+[[IoT Methods|IoT Methods]]
