@@ -1,6 +1,6 @@
-###Welcome to the IoT Hackathon Wiki!###
+### Welcome to the IoT Hackathon Wiki! ###
 
-##Table of Contents##
+## Table of Contents ##
 
 [[Project Goal|Project Goal]]
 
