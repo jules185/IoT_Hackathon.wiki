@@ -1,5 +1,7 @@
 The minimum viable product designed during the course of the two day hackathon consists out of a Student Webpage, an Telegram Bot, a Lecturer Dashboard and an output via a traffic light showing the current status of the break score.
 
+![Test](https://articulate-heroes.s3.amazonaws.com/uploads/rte/kgrtehja_DancingBannana.gif)
+
 ![Overview StayFocussed](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Overview%20StayFocussed.png)
 
 **Webpage**
