@@ -50,6 +50,7 @@ The bot can also respond to prohibited or unknonwn messages:
 
 This is what a typical student interaction with the bot could look like:
 
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Student_Interaction_Bot.png)
 
 
 **Lecturer Dashboard**
