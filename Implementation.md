@@ -1,10 +1,13 @@
-Implementation Steps
-Prerequisites
-Copied original files as backup to GIT
-Copied original files as working base to GIT
-Installed WinSCP (Windows) for FTP Access and PuTTY for Raspberry Pi configuration
+### Implementation Steps
+
+**Prerequisites**
+
+1. Copied original files as backup to GIT
+2. Copied original files as working base to GIT
+3. Installed WinSCP (Windows) for FTP Access and PuTTY for Raspberry Pi configuration
 	FTP Access: Username: pi, Password: raspberry
-Issue: The initial pi user had no write rights on the pi. This was solved through a customization of the user rights by the root user. Another rights adjustment was necessary when we tried to execute a python script on the server.
+
+___ Issue: The initial pi user had no write rights on the pi. This was solved through a customization of the user rights by the root user. Another rights adjustment was necessary when we tried to execute a python script on the server.
  
 Home Assistant Configuration
  
