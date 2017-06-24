@@ -1,0 +1,1 @@
+an Project of the HHZ IoT Hackathon 2017 - the other projects can be found here: https://cdeck3r.github.io/2017-06-13-SCM-IoTHackathon/
