@@ -2,6 +2,7 @@ The minimum viable product designed during the course of the two day hackathon c
 
 ![Overview StayFocussed](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Overview%20StayFocussed.png)
 
+
 **Webpage**
 
 The webpage is hosted on the raspberry pi and is reachable via the url of the Raspberry. Here the student have the possibility to click the “Request Break” button every 90 minutes.
@@ -13,6 +14,7 @@ The page is accessible via every device running a browser.
 
 ![Webpage Button Mobile](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPage_Mobile.png)
 ![Webpage Button Pressed Mobile](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPressedPage_Mobile.png)
+
 
 **Telegram StayFocussed Bot**
 
