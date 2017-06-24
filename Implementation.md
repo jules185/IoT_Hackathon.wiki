@@ -13,6 +13,7 @@
 ## Home Assistant Configuration
  
 **1. Overview of project-relevant Home Assistant configuration files:**
+
     * configuration.yaml: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
     * customized.yaml: Definition of display names for certain entities
     * groups.yaml: Grouping of sensors and further groups, definition of what is shown on the dashboard
