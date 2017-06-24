@@ -45,6 +45,8 @@ The bot can also respond to prohibited or unknonwn messages:
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_6.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_7.png)
 
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_2.png)
+
 This is what a typical student interaction with the bot could look like:
 
 
@@ -78,7 +80,6 @@ These notifications are also available for too high CO2 levels and when it is to
 The Philips Hue acts as a status light for the overall break score. The light is green when the score is below 50, yellow as long as the score is between 50 and 100 and red when the score is above 100.
 
 
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_2.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_3.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_4.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_5.png)
