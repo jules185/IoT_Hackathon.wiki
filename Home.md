@@ -18,12 +18,14 @@ Additionally, our goal was to build a service based on our solution. Therefore, 
 
 [[Approach|Approach]]
 
+[[Architecture|Architecture]]
+
 [[Implementation|Implementation]]
 
 [[MVP|MVP]]
 
-
-
-[[Architecture|Architecture]]
-
 [[IoT Methods|IoT Methods]]
+
+[[IoT Design Principles|IoT Design Principles]]
+
+[[Service Discovery|Service Discovery]]
