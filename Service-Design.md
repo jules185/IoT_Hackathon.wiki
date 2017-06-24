@@ -35,3 +35,25 @@ The following BPMN diagram describes the overall business process of the MVP. â€
 * Score is resetted when lecture interval starts over
 * Students are automatically unregistered every day at 12 pm.
 * The user input is documented in a separate log file.
+
+### Scoring Logic
+
+![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/Scoring%20Logic.png)
+
+he centerpiece of the StayFocussed service is its scoring logic. The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
+Timer
+1 min (1 Pt)
+User Input
+* Website Button Click (5 Pt)  (Button blocked for 90 minutes)
+* Telegram Bot Command (5 Pt) (Command blocked until lecture is restarted)
+Brightness
+* Bright > 600 lux  (+ 0 Points)
+* Medium 200 - 600 lux (+ 10 Points)
+* Dark < 200 lux (+ 20 Points)
+Air Quality (CO2)
+* Good Quality < 600 ppm (+ 0 Points)
+* Medium Quality 600 - 1000 ppm (+25 Points)
+* Bad Quality > 1000 ppm (+ 50 Points)
+Output (based on the score):
+A score above 100 leads to a notification on the Home Assistant Dashboard. If no measure is taken and the score continues to rise, another notification will appear at 150 points. Further suggestions, like opening the window or turning on lights are made upon the CO2 level or brightness.
+Furthermore, a Philips Hue in the lecture room acts as traffic light indicator of the break score. A break score less than 50 points will result in green light, 50-100 points in yellow and scores greater than 100 will trigger red light.
