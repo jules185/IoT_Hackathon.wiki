@@ -1,1 +1,1 @@
-_placeholder_
+![Architecture](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Architecture/Architecture.png)
