@@ -1,11 +1,37 @@
 The initial idea of StayFocussed came up during an half hourly team brainstorming. To find a solution offering with the right value to our target groups of lecturer and students we used the Value Proposition Canvas as a method to define our service.
 
-# Value Proposition Canvas
+### Value Proposition Canvas
 
 ![Value Proposition Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/VPC.jpg)
 
 We identified the time between breaks as an important factor to improve concentration and learning, which is often forgotten by lecturers. This is proven by several researchers, here two examples  
-Atsunori Ariga, Alejandro Lleras. Brief and rare mental 'breaks' keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements. Cognition, 2011; DOI: 10.1016/j.cognition.2010.12.007
-Huffington Post. You’ve Been Taking Breaks All Wrong. Here’s How To Do It Right. http://www.huffingtonpost.com/2013/12/19/youve-been-taking-breaks-_n_4453448.html
+* Atsunori Ariga, Alejandro Lleras. Brief and rare mental 'breaks' keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements. Cognition, 2011; DOI: 10.1016/j.cognition.2010.12.007
+* Huffington Post. You’ve Been Taking Breaks All Wrong. Here’s How To Do It Right. http://www.huffingtonpost.com/2013/12/19/youve-been-taking-breaks-_n_4453448.html
  
 Furthermore we monitor user mood, brightness and CO2 level of the room.
+
+### Business Model Canvas
+
+The finished product will be used at the HHZ. Nevertheless the service could be offered to further universities or could be offered to companies having office workers. The Business Model Canvas describes how a possible business model based on the service could look like.
+
+![Business Model Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/BMC.PNG)
+
+The following BPMN diagram describes the overall business process of the MVP. “Student registers” and the “Scoring Process” are modeled as subprocesses. Students have the ability to request a break via StayFocussed using a web page showing a button to request a break or a Telegram Bot. Lecturer can control the system via the Home Assistant Dashboard or the Telegram Bot.
+
+![BPMN Diagram](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/BPMN.png)
+
+### User Stories
+
+* Lecturer can go to Home Assistant dashboard or Telegram Bot and start the lecture
+* Students can register to Telegram Bot to send break requests and get break notifications
+* Students can request break via Telegram Bot or web page (request are limited to one every 90 minutes)
+* Lecturer can see sensor data of brightness and CO2 level, number of user inputs and StayFocussed score on a dashboard
+* Lecturer receives message via Telegram Bot about status of StayFocussed Index and suggestions which measures should be taken
+* Lecturer receives message via Notifications on the dashboard about status of StayFocussed index and Suggestions which measures should be taken
+* Lecturer can stop lecture interval and starts new lecture after break in the dashboard or via Telegram Bot
+* Students receive message that lecture starts again (come back from coffee pot ;) ).
+* Students can unregister from lecture notifications in the Telegram Bot
+* Score is calculated based upon user input, sensor input and timer
+* Score is resetted when lecture interval starts over
+* Students are automatically unregistered every day at 12 pm.
+* The user input is documented in a separate log file.
