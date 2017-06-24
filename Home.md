@@ -29,3 +29,9 @@ Additionally, our goal was to build a service based on our solution. Therefore, 
 [[IoT Design Principles|IoT Design Principles]]
 
 [[Service Discovery|Service Discovery]]
+
+[[Outlook|Outlook]]
+
+[[Lessons Learned|Lessons Learned]]
+
+[[MVP|MVP]]
