@@ -10,20 +10,20 @@ Additionally, our goal was to build a service based on our solution. Therefore, 
 
 ## Table of Contents ##
 
-[[Approach|Approach]]
-
 [[Project Goal|Project Goal]]
-
-[[Service Design|Service Design]]
 
 [[Organization|Organization]]
 
-[[MVP|MVP]]
+[[Service Design|Service Design]]
 
-[[Architecture|Architecture]]
+[[Approach|Approach]]
 
 [[Implementation|Implementation]]
 
+[[MVP|MVP]]
+
+
+
+[[Architecture|Architecture]]
+
 [[IoT Methods|IoT Methods]]
-
-
