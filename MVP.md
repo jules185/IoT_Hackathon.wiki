@@ -1,12 +1,23 @@
 The minimum viable product designed during the course of the two day hackathon consists out of a Student Webpage, an Telegram Bot, a Lecturer Dashboard and an output via a traffic light showing the current status of the break score.
 
-![Overview StayFocussed](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Overview%20StayFocussed.png)ge**
+![Overview StayFocussed](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Overview%20StayFocussed.png)
+
+**Webpage**
+
 The webpage is hosted on the raspberry pi and is reachable via the url of the Raspberry. Here the student have the possibility to click the “Request Break” button every 90 minutes.
 
-//picture
+![Webpage Button](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPage.png)
+![Webpage Button Pressed](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPressedPage.png)
+
+The page is accessible via every device running a browser.
+
+![Webpage Button Mobile](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPressedPage.png)
+![Webpage Button Pressed Mobile](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPressedPage_Mobile.png)
 
 **Telegram StayFocussed Bot**
+
 The StayFocussed bot (https://telegram.me/stayfocussed_bot) can be used from the Telegram Messenger, which is available for mobile and PC. When the bot is accessed the first time the student and lecturer have to click start activate the bot such that he is allowed to send messages to the user. A welcome message explains the available bot commands which are for students:
+    
 * /register - Sign up for recent lecture
 * /break - Request a break (is allowed every 90 minutes)
 * /unregister - Unregister from recent lecture and messages
@@ -14,6 +25,7 @@ When Students are registered they receive messages when the lecture start and st
 Lecturer can use:
 * /start_lecture - Starts a new lecture interval
 * /stop_lecture - Stops the lecture interval
+    
 
 //picture
 
