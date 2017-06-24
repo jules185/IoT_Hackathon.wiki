@@ -1,8 +1,6 @@
 The minimum viable product designed during the course of the two day hackathon consists out of a Student Webpage, an Telegram Bot, a Lecturer Dashboard and an output via a traffic light showing the current status of the break score.
 
-//picture
-
-**Webpage**
+![Overview StayFocussed](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Overview%20StayFocussed.png)ge**
 The webpage is hosted on the raspberry pi and is reachable via the url of the Raspberry. Here the student have the possibility to click the “Request Break” button every 90 minutes.
 
 //picture
