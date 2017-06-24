@@ -36,7 +36,7 @@ lecturemonitor:
 	- sensor.breakscore
 	- sensor.breakrequestcount
 ```
-![Lecture monitor group](https://githup.com/jules185/IoT_Hackathon/Deliverables/Documentation/Implementation/lecturemonitor_group.png)
+![Lecture monitor group](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Implementation/lecturemonitor_group.png?raw=true)
 
 #### 4. Implement break request recognition:
 
