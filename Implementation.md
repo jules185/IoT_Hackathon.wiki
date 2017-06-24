@@ -68,7 +68,7 @@ We defined a statistics sensor in Home Assistant that keeps track of the “brea
 The break score is calculated in Home Assistant ad hoc by checking different factors, namely time in minutes, received break requests \* 5 and the quality of air and light. The calculation takes place in a value template in sensors.yaml and uses JINJA2 logic expressions.
 
 
-####7. Notifications:
+#### 7. Notifications:
 
 **Home Assistant:** Notifications are published to the Home Assistant dashboard at 192.168.1.135:8123 using the built-in notify component of Home Assistant. The user is presented a panel which contains information on call to actions and recommendations. Notifications are sent based on the priorly defined thresholds for the break score.
 
