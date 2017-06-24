@@ -1,4 +1,4 @@
-This chapter describes how an ongoing development looks like and provides a complementing concept.
+This page describes how an ongoing development looks like and provides a complementing concept.
 
 * Integration in Relax (Moodle instance of University Reutlingen) - Students should enter their Telegram ID during signup for a course. This ensures that only students who signed up for the lecture can access the bot and the webpage (Advanced Service Discovery)
 * Lecturer can add students via Telegram Bot
