@@ -1,6 +1,6 @@
 ## Implementation Steps
 
-###Prerequisites
+### Prerequisites
 
 1. Copied original files as backup to GIT
 2. Copied original files as working base to GIT
@@ -10,7 +10,7 @@
 
 >**Issue:** The initial pi user had no write rights on the pi. This was solved through a customization of the user rights by the root user. Another rights adjustment was necessary when we tried to execute a python script on the server.
  
-###Home Assistant Configuration
+### Home Assistant Configuration
  
 **1. Overview of project-relevant Home Assistant configuration files:**
     * **configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
