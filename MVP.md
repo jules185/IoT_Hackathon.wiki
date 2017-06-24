@@ -31,9 +31,18 @@ The lecturer can use two additional functions:
     /start_lecture - Starts a new lecture interval
     /stop_lecture - Stops the lecture interval
     
-![Telegram Bot Start](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Start.png)
+This is what the commands look like in the Telegram app:
 
+![Telegram Bot Start](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Start.png)
 ![Bot Commands](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Command.png)
+
+The bot is responsive, every time he receives a command he send a response to the requestor:
+
+The bot can also respond to prohibited or unknonwn messages: 
+
+This is what a typical student interaction with the bot could look like:
+
+
 
 **Lecturer Dashboard**
 
@@ -59,7 +68,8 @@ If the break score gets too high a notification is shown on the dashboard:
 
 These notifications are also available for too high CO2 levels and when it is too dark in the room.
 
-Hue
+**Hue**
+
 The Philips Hue acts as a status light for the overall break score. The light is green when the score is below 50, yellow as long as the score is between 50 and 100 and red when the score is above 100.
 
 
