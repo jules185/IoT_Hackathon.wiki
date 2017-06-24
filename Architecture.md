@@ -9,6 +9,7 @@ The StayFocussed project is based upon the pre-existing hardware setup from the 
 * Radio Module
 
 **Decision to use Home Assistant**
+
 The existing sensor infrastructure in the HHZ is already connected to the Home Assistant IoT Platform, which makes the usage of sensor data fairly straightforward. Furthermore, Home Assistant offers a number of useful integrations, e.g. a REST API,  and so we decided to use it as main platform for our project development.
 
 
