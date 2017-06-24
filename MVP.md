@@ -21,7 +21,9 @@ The StayFocussed bot (https://telegram.me/stayfocussed_bot) can be used from the
     /register - Sign up for recent lecture
     /break - Request a break (is allowed every 90 minutes)
     /unregister - Unregister from recent lecture and messages
+
 When Students are registered they receive messages when the lecture start and stops.
+
 Lecturer can use:
     
     /start_lecture - Starts a new lecture interval
@@ -48,13 +50,6 @@ The dashboard consists of the following items:
 * Break score in Points (Calculation see Nassi-Shneiderman Diagramm)
 * Break Request Count: Number of breaks requested via bot or web page since the lecture started
 
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_1.png)
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_2.png)
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_3.png)
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_4.png)
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_5.png)
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_6.png)
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_7.png)
 
 If the break score gets too high a notification is shown on the dashboard:
 
@@ -65,3 +60,11 @@ These notifications are also available for too high CO2 levels and when it is to
 Hue
 The Philips Hue acts as a status light for the overall break score. The light is green when the score is below 50, yellow as long as the score is between 50 and 100 and red when the score is above 100.
 
+
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_1.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_2.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_3.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_4.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_5.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_6.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_7.png)
