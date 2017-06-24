@@ -2,3 +2,4 @@ The initial idea of StayFocussed came up during an half hourly team brainstormin
 
 # Value Proposition Canvas
 
+![Value Proposition Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/VPC.jpg)
