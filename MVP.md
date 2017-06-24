@@ -38,6 +38,8 @@ This is what the commands look like in the Telegram app:
 
 The bot is responsive, every time he receives a command he send a response to the requestor:
 
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_1.png)
+
 The bot can also respond to prohibited or unknonwn messages: 
 
 This is what a typical student interaction with the bot could look like:
@@ -68,12 +70,11 @@ If the break score gets too high a notification is shown on the dashboard:
 
 These notifications are also available for too high CO2 levels and when it is too dark in the room.
 
-**Hue**
+**Philips Hue**
 
 The Philips Hue acts as a status light for the overall break score. The light is green when the score is below 50, yellow as long as the score is between 50 and 100 and red when the score is above 100.
 
 
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_1.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_2.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_3.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_4.png)
