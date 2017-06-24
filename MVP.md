@@ -26,7 +26,7 @@ The StayFocussed bot (https://telegram.me/stayfocussed_bot) can be used from the
 
 When Students are registered they receive messages when the lecture start and stops.
 
-Lecturer can use:
+The lecturer can use two additional functions:
     
     /start_lecture - Starts a new lecture interval
     /stop_lecture - Stops the lecture interval
