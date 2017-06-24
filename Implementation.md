@@ -12,19 +12,19 @@
  
 ### Home Assistant Configuration
  
-**1. Overview of project-relevant Home Assistant configuration files:**
+** 1. Overview of project-relevant Home Assistant configuration files:**
     * **configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
     * **customized.yaml**: Definition of display names for certain entities
     * **groups.yaml**: Grouping of sensors and further groups, definition of what is shown on the dashboard
     * **sensors.yaml**: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
     * **automations.yaml**: Implementation of automated actions (e.g. notifications)
-**2. Define necessary sensors in sensors.yaml and configuration.yaml:**
+** 2. Define necessary sensors in sensors.yaml and configuration.yaml:**
     1. Air quality (mysensors in configuration.yaml)
     2. Brightness (mysensors in configuration.yaml)
     3. Timer (template in sensors.yaml)
     4. Break score (template in sensors.yaml)
     5. Break request count (template in sensors.yaml)
-**3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor:**
+** 3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor: **
 ```
 lecturemonitor:
     name: Lecture status
@@ -34,10 +34,10 @@ lecturemonitor:
 	- sensor.breakscore
 	- sensor.breakrequestcount
 ```
-**4. Implement break request recognition:**
+** 4. Implement break request recognition: **
 
 Break requests are possible via Telegram bot and via a website. To track both sources, a “breakrequest” dummy switch in Home Assistant is used that can be toggled by sending a service request to the Home Assistant REST-API. This switch is hidden, so it can’t be toggled directly via Home Assistant. In case of the website input, the toggling is done with a button with underlying AJAX in Javascript:
-```
+```javascript
 $.ajax({
     type: "POST",
     url: "http://192.168.1.135:8123/api/services/input_boolean/toggle",
@@ -68,7 +68,7 @@ The break score is calculated in Home Assistant ad hoc by checking different fac
 **Telegram Bot Script:** Script checks the current values of the break score as well as the air quality and brightness sensors. If one of these values exceeds the defined limits (see “Scoring Metrics”) the script sends a corresponding update to the bot which will trigger the appropriate message to be sent to all users.
 >**Remark:** Though far from ideal, the approach of pulling the current status from Home Assistent every iteration (every 10-15 seconds) was necessary as Home Assistant proved unable to send a notification to a Telegram Bot (only to a single user with a distinct user id) and the time remaining in the hackathon was insufficient for implementing a MQTT-based approach.
 
-**8. Philips Hue: **
+**8. Philips Hue:**
 
 The current condition is also visualized based on different colors with help of a Philips Hue lamp. The lamp is integrated into the Home Assistant landscape using a given API. Color changes are defined in the automations.yaml, where a break score of
 ```
