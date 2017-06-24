@@ -14,10 +14,10 @@
  
 #### 1. Overview of project-relevant Home Assistant configuration files:
 * **configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
-* customized.yaml: Definition of display names for certain entities
-* groups.yaml: Grouping of sensors and further groups, definition of what is shown on the dashboard
-* sensors.yaml: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
-* automations.yaml: Implementation of automated actions (e.g. notifications)
+* **customized.yaml**: Definition of display names for certain entities
+* **groups.yaml**: Grouping of sensors and further groups, definition of what is shown on the dashboard
+* **sensors.yaml**: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
+* **automations.yaml**: Implementation of automated actions (e.g. notifications)
 
 #### 2. Define necessary sensors in sensors.yaml and configuration.yaml:
 * Air quality (mysensors in configuration.yaml)
