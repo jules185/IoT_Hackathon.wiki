@@ -9,6 +9,7 @@ Our team consisted of the following members:
 * Jutta Degele – Scoring, Dashboard, Webpage Development, Backend
 * Manh Phi Nguyen – Architecture, Backend, Notifications, Philips Hue
 * Sascha Krauss – Service Discovery, Service Modeling Methods, Documentation
+
 The roles were initially defined based on the respective prior knowledge and clarified during the course of the hackathon. All tasks were carried out in one room with all team members present working face-to-face. This enabled us to discuss problems and find solutions without any delays.
 
 
