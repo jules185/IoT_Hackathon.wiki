@@ -13,21 +13,20 @@
 ## Home Assistant Configuration
  
 #### 1. Overview of project-relevant Home Assistant configuration files:
-
-    * configuration.yaml: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
-    * customized.yaml: Definition of display names for certain entities
-    * groups.yaml: Grouping of sensors and further groups, definition of what is shown on the dashboard
-    * sensors.yaml: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
-    * automations.yaml: Implementation of automated actions (e.g. notifications)
+* configuration.yaml: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
+* customized.yaml: Definition of display names for certain entities
+* groups.yaml: Grouping of sensors and further groups, definition of what is shown on the dashboard
+* sensors.yaml: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
+* automations.yaml: Implementation of automated actions (e.g. notifications)
 
 #### 2. Define necessary sensors in sensors.yaml and configuration.yaml:
-    1. Air quality (mysensors in configuration.yaml)
-    2. Brightness (mysensors in configuration.yaml)
-    3. Timer (template in sensors.yaml)
-    4. Break score (template in sensors.yaml)
-    5. Break request count (template in sensors.yaml)
+* Air quality (mysensors in configuration.yaml)
+* Brightness (mysensors in configuration.yaml)
+* Timer (template in sensors.yaml)
+* Break score (template in sensors.yaml)
+* Break request count (template in sensors.yaml)
 
-**3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor:**
+#### 3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor:
 ```
 lecturemonitor:
     name: Lecture status
@@ -38,7 +37,7 @@ lecturemonitor:
 	- sensor.breakrequestcount
 ```
 
-**4. Implement break request recognition:**
+#### 4. Implement break request recognition:
 
 Break requests are possible via Telegram bot and via a website. To track both sources, a “breakrequest” dummy switch in Home Assistant is used that can be toggled by sending a service request to the Home Assistant REST-API. This switch is hidden, so it can’t be toggled directly via Home Assistant. In case of the website input, the toggling is done with a button with underlying AJAX in Javascript:
 ```javascript
@@ -56,19 +55,19 @@ We defined a statistics sensor in Home Assistant that keeps track of the “brea
 >**Solution:** To ensure that the statistic sensor is permanently resetted, we created an automation that restarts Home Assistant after the end of a lecture interval.
  
 
-**5. Make sure that users can only send one break request per lecture period:**
+#### 5. Make sure that users can only send one break request per lecture period:
 
 **Website:** The button “Request Break” is disabled after clicking. A countdown shows when the next break can be requested (after 90 minutes). Using “localStorage” prevents a simple bypassing of this measure by refreshing.
 
 **Telegram Bot Script:** The UserID of every user sending a break request is stored in an array. Every time a new request arrives, the ID is compared with the already stored IDs. Only requests by users who have not yet been stored are processed.
 
 
-**6. Calculation of the break score:**
+#### 6. Calculation of the break score:
 
 The break score is calculated in Home Assistant ad hoc by checking different factors, namely time in minutes, received break requests \* 5 and the quality of air and light. The calculation takes place in a value template in sensors.yaml and uses JINJA2 logic expressions.
 
 
-**7. Notifications:**
+####7. Notifications:
 
 **Home Assistant:** Notifications are published to the Home Assistant dashboard at 192.168.1.135:8123 using the built-in notify component of Home Assistant. The user is presented a panel which contains information on call to actions and recommendations. Notifications are sent based on the priorly defined thresholds for the break score.
 
@@ -76,7 +75,7 @@ The break score is calculated in Home Assistant ad hoc by checking different fac
 >**Remark:** Though far from ideal, the approach of pulling the current status from Home Assistent every iteration (every 10-15 seconds) was necessary as Home Assistant proved unable to send a notification to a Telegram Bot (only to a single user with a distinct user id) and the time remaining in the hackathon was insufficient for implementing a MQTT-based approach.
 
 
-**8. Philips Hue:**
+#### 8. Philips Hue:
 
 The current condition is also visualized based on different colors with help of a Philips Hue lamp. The lamp is integrated into the Home Assistant landscape using a given API. Color changes are defined in the automations.yaml, where a break score of
 ```
