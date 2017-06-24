@@ -1,6 +1,6 @@
-## Implementation Steps
+# Implementation Steps
 
-### Prerequisites
+## Prerequisites
 
 1. Copied original files as backup to GIT
 2. Copied original files as working base to GIT
@@ -10,21 +10,21 @@
 
 >**Issue:** The initial pi user had no write rights on the pi. This was solved through a customization of the user rights by the root user. Another rights adjustment was necessary when we tried to execute a python script on the server.
  
-### Home Assistant Configuration
+## Home Assistant Configuration
  
-** 1. Overview of project-relevant Home Assistant configuration files:**
-    * **configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
+**1. Overview of project-relevant Home Assistant configuration files:**
+    ** * configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
     * **customized.yaml**: Definition of display names for certain entities
     * **groups.yaml**: Grouping of sensors and further groups, definition of what is shown on the dashboard
     * **sensors.yaml**: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
     * **automations.yaml**: Implementation of automated actions (e.g. notifications)
-** 2. Define necessary sensors in sensors.yaml and configuration.yaml:**
+**2. Define necessary sensors in sensors.yaml and configuration.yaml:**
     1. Air quality (mysensors in configuration.yaml)
     2. Brightness (mysensors in configuration.yaml)
     3. Timer (template in sensors.yaml)
     4. Break score (template in sensors.yaml)
     5. Break request count (template in sensors.yaml)
-** 3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor: **
+**3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor:**
 ```
 lecturemonitor:
     name: Lecture status
@@ -34,7 +34,7 @@ lecturemonitor:
 	- sensor.breakscore
 	- sensor.breakrequestcount
 ```
-** 4. Implement break request recognition: **
+**4. Implement break request recognition:**
 
 Break requests are possible via Telegram bot and via a website. To track both sources, a “breakrequest” dummy switch in Home Assistant is used that can be toggled by sending a service request to the Home Assistant REST-API. This switch is hidden, so it can’t be toggled directly via Home Assistant. In case of the website input, the toggling is done with a button with underlying AJAX in Javascript:
 ```javascript
@@ -76,12 +76,12 @@ The current condition is also visualized based on different colors with help of 
 50 - 100 equals to orange and
 /> 100 equals to red
 ```
-### Website
+## Website
 We have implemented a website which can be used by students to actively request breaks. The website was programmed using HTML, CSS (Skeleton framework) and JS. It is intended to allow human input in addition to real-world data (sensor data) since cognitive performance is also affected by individual regenerative capacity. The website is hosted using an Apache2 Web Server on the Raspberry Pi. It is the same Raspberry Pi which runs the Home Assistant instance. The website is available at: 192.168.1.135.80.
 
 In order to avoid any misuse of the break request functionality, we have implemented a blocking mechanism which only allows break requests every 90 minutes.
 
-### Telegram Bot
+## Telegram Bot
 1. Created new bot via @BotFather in Telegram
 2. Defined name (StayFocussed), username (@stayfocussed_bot) and description
 3. Bot offers different commands, respective actions are implemented in a Python script
@@ -92,7 +92,7 @@ In order to avoid any misuse of the break request functionality, we have impleme
     * /stop_lecture: stops the lecture via remotely toggling the respective button in Home Assistant (can only be used by professors)
 >**Remark:** for a more detailed description of the functionality of and logic behind the Bot, see section “Telegram Bot Script”
 
-### Telegram Bot Script
+## Telegram Bot Script
 **1. General Info:**
 
 The Telegram Bot @stayfocussed_bot is powered by the Python script “TelegramBotSkript.py”. The script runs on the Raspberry Pi. Ideally, it should be run whenever the Pi is up and running (executed at boot). As long as the script is not running, commands can be send to the bot, but it will not react in any way. When the script is started, the bot will process all updates sent to the bot within the last 24h. This limitation is due to the fact that Telegram does not keep the updates longer than that. It is recommended not to spam the bot, as it will reply to every single message received when running.
@@ -101,7 +101,7 @@ The Bot will only react usefully to the five commands specified in the section �
 
 **2. Script Logic:**
 
-**Design Principles:**
+### Design Principles:**
 
 Authorization: Users are distinguished into professors and students. Both can request breaks, but only professors can start and end the lectures while only students can register and unregister as such.
 
@@ -113,7 +113,7 @@ Register/unregister: students must register as a student if they want to request
 
 Notifications: Only one notification will be sent to alert the professor and students about worsening conditions upon the corresponding value crossing the threshold. This was chosen to avoid too frequent interruptions of the lecture.
 
-**Detailed Description:**
+## Detailed Description:
 
 The Script runs in an infinite loop. Each loop contains two steps. First, messages from users via Telegram are handled. Second, the current status in Home Assistant is checked and any changes compared to the last check are handled. Whenever any message to the users is triggered, a log entry is also created in the “TelegramBot.log” file.
 
