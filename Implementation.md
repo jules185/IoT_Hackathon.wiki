@@ -13,17 +13,19 @@
 ## Home Assistant Configuration
  
 **1. Overview of project-relevant Home Assistant configuration files:**
-    ** * configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
+    - **configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
     * **customized.yaml**: Definition of display names for certain entities
     * **groups.yaml**: Grouping of sensors and further groups, definition of what is shown on the dashboard
     * **sensors.yaml**: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
     * **automations.yaml**: Implementation of automated actions (e.g. notifications)
+
 **2. Define necessary sensors in sensors.yaml and configuration.yaml:**
     1. Air quality (mysensors in configuration.yaml)
     2. Brightness (mysensors in configuration.yaml)
     3. Timer (template in sensors.yaml)
     4. Break score (template in sensors.yaml)
     5. Break request count (template in sensors.yaml)
+
 **3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor:**
 ```
 lecturemonitor:
@@ -34,6 +36,7 @@ lecturemonitor:
 	- sensor.breakscore
 	- sensor.breakrequestcount
 ```
+
 **4. Implement break request recognition:**
 
 Break requests are possible via Telegram bot and via a website. To track both sources, a “breakrequest” dummy switch in Home Assistant is used that can be toggled by sending a service request to the Home Assistant REST-API. This switch is hidden, so it can’t be toggled directly via Home Assistant. In case of the website input, the toggling is done with a button with underlying AJAX in Javascript:
@@ -51,15 +54,18 @@ We defined a statistics sensor in Home Assistant that keeps track of the “brea
  
 >**Solution:** To ensure that the statistic sensor is permanently resetted, we created an automation that restarts Home Assistant after the end of a lecture interval.
  
+
 **5. Make sure that users can only send one break request per lecture period:**
 
 **Website:** The button “Request Break” is disabled after clicking. A countdown shows when the next break can be requested (after 90 minutes). Using “localStorage” prevents a simple bypassing of this measure by refreshing.
 
 **Telegram Bot Script:** The UserID of every user sending a break request is stored in an array. Every time a new request arrives, the ID is compared with the already stored IDs. Only requests by users who have not yet been stored are processed.
 
+
 **6. Calculation of the break score:**
 
 The break score is calculated in Home Assistant ad hoc by checking different factors, namely time in minutes, received break requests \* 5 and the quality of air and light. The calculation takes place in a value template in sensors.yaml and uses JINJA2 logic expressions.
+
 
 **7. Notifications:**
 
@@ -67,6 +73,7 @@ The break score is calculated in Home Assistant ad hoc by checking different fac
 
 **Telegram Bot Script:** Script checks the current values of the break score as well as the air quality and brightness sensors. If one of these values exceeds the defined limits (see “Scoring Metrics”) the script sends a corresponding update to the bot which will trigger the appropriate message to be sent to all users.
 >**Remark:** Though far from ideal, the approach of pulling the current status from Home Assistent every iteration (every 10-15 seconds) was necessary as Home Assistant proved unable to send a notification to a Telegram Bot (only to a single user with a distinct user id) and the time remaining in the hackathon was insufficient for implementing a MQTT-based approach.
+
 
 **8. Philips Hue:**
 
@@ -93,15 +100,15 @@ In order to avoid any misuse of the break request functionality, we have impleme
 >**Remark:** for a more detailed description of the functionality of and logic behind the Bot, see section “Telegram Bot Script”
 
 ## Telegram Bot Script
-**1. General Info:**
+### 1. General Info:
 
 The Telegram Bot @stayfocussed_bot is powered by the Python script “TelegramBotSkript.py”. The script runs on the Raspberry Pi. Ideally, it should be run whenever the Pi is up and running (executed at boot). As long as the script is not running, commands can be send to the bot, but it will not react in any way. When the script is started, the bot will process all updates sent to the bot within the last 24h. This limitation is due to the fact that Telegram does not keep the updates longer than that. It is recommended not to spam the bot, as it will reply to every single message received when running.
 
 The Bot will only react usefully to the five commands specified in the section “Telegram Bot” as well as to status changes it detects in Home Assistant. Any other messages a user sends to the bot will result in the message “invalid input. please use one of the commands found under /”. This was chosen so that spamming of non-bot related messages will be discouraged as the user will likely get bored with receiving the same boring response every time.
 
-**2. Script Logic:**
+### 2. Script Logic:
 
-### Design Principles:**
+#### Design Principles:
 
 Authorization: Users are distinguished into professors and students. Both can request breaks, but only professors can start and end the lectures while only students can register and unregister as such.
 
@@ -113,7 +120,7 @@ Register/unregister: students must register as a student if they want to request
 
 Notifications: Only one notification will be sent to alert the professor and students about worsening conditions upon the corresponding value crossing the threshold. This was chosen to avoid too frequent interruptions of the lecture.
 
-## Detailed Description:
+#### Detailed Description:
 
 The Script runs in an infinite loop. Each loop contains two steps. First, messages from users via Telegram are handled. Second, the current status in Home Assistant is checked and any changes compared to the last check are handled. Whenever any message to the users is triggered, a log entry is also created in the “TelegramBot.log” file.
 
