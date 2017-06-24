@@ -5,18 +5,19 @@
 1. Copied original files as backup to GIT
 2. Copied original files as working base to GIT
 3. Installed WinSCP (Windows) for FTP Access and PuTTY for Raspberry Pi configuration
+
 	FTP Access: Username: pi, Password: raspberry
 
-___ Issue: The initial pi user had no write rights on the pi. This was solved through a customization of the user rights by the root user. Another rights adjustment was necessary when we tried to execute a python script on the server.
+**Issue:** The initial pi user had no write rights on the pi. This was solved through a customization of the user rights by the root user. Another rights adjustment was necessary when we tried to execute a python script on the server.
  
-Home Assistant Configuration
+**Home Assistant Configuration**
  
-Overview of project-relevant Home Assistant configuration files:
-configuration.yaml: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
-customized.yaml: Definition of display names for certain entities
-groups.yaml: Grouping of sensors and further groups, definition of what is shown on the dashboard
-sensors.yaml: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
-automations.yaml: Implementation of automated actions (e.g. notifications)
+1. Overview of project-relevant Home Assistant configuration files:
+* **configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
+* **customized.yaml**: Definition of display names for certain entities
+* **groups.yaml**: Grouping of sensors and further groups, definition of what is shown on the dashboard
+* **sensors.yaml**: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
+* **automations.yaml**: Implementation of automated actions (e.g. notifications)
 Define necessary sensors in sensors.yaml and configuration.yaml:
 Air quality (mysensors in configuration.yaml)
 Brightness (mysensors in configuration.yaml)
