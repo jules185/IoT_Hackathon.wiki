@@ -23,11 +23,11 @@ The StayFocussed bot (https://telegram.me/stayfocussed_bot) can be used from the
     /unregister - Unregister from recent lecture and messages
 When Students are registered they receive messages when the lecture start and stops.
 Lecturer can use:
+    
     /start_lecture - Starts a new lecture interval
     /stop_lecture - Stops the lecture interval
     
-
-//picture
+![Telegram Bot Start](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Start.png)
 
 **Lecturer Dashboard**
 The lecturer dashboard was created in Home Assistant using available components, the configuration file and a python script coordinating the interaction between the bot and the dashboard.
