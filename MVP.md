@@ -11,7 +11,7 @@ The webpage is hosted on the raspberry pi and is reachable via the url of the Ra
 
 The page is accessible via every device running a browser.
 
-![Webpage Button Mobile](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPressedPage.png)
+![Webpage Button Mobile](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPage_Mobile.png)
 ![Webpage Button Pressed Mobile](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/ButtonPressedPage_Mobile.png)
 
 **Telegram StayFocussed Bot**
@@ -23,8 +23,8 @@ The StayFocussed bot (https://telegram.me/stayfocussed_bot) can be used from the
     /unregister - Unregister from recent lecture and messages
 When Students are registered they receive messages when the lecture start and stops.
 Lecturer can use:
-* /start_lecture - Starts a new lecture interval
-* /stop_lecture - Stops the lecture interval
+    /start_lecture - Starts a new lecture interval
+    /stop_lecture - Stops the lecture interval
     
 
 //picture
