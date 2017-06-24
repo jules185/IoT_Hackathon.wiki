@@ -14,7 +14,7 @@ Furthermore we monitor user mood, brightness and CO2 level of the room.
 
 The finished product will be used at the HHZ. Nevertheless the service could be offered to further universities or could be offered to companies having office workers. The Business Model Canvas describes how a possible business model based on the service could look like.
 
-![Business Model Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/BMC.PNG)
+![Business Model Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/BMC.PNG)
 
 The following BPMN diagram describes the overall business process of the MVP. “Student registers” and the “Scoring Process” are modeled as subprocesses. Students have the ability to request a break via StayFocussed using a web page showing a button to request a break or a Telegram Bot. Lecturer can control the system via the Home Assistant Dashboard or the Telegram Bot.
 
