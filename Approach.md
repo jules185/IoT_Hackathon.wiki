@@ -1,3 +1,7 @@
+### Living Lab Process
+
+According to the principle “Build what you use. Use what you build” the project is part of Living Lab Environment of the Herman Hollerith Centre (HHZ) which aims to bundle different IoT projects created by students at HHZ aiming to improve Teaching and Learning. This project was produced during the elective subject IoT and its Hackathon in 2017.
+
 ### Development Method
 
 For the Hackathon we used an adjusted scrum approach. Forefront we defined the project goal, designed a Value Proposition Canvas, a Business Model Canvas and a business process. Based on this information we defined the user stories.
