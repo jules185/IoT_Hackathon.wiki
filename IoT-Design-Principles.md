@@ -1,5 +1,5 @@
 **IoT Platform Functionality**
-The following chapter describes how our solution matches the typical architecture of an IoT Platform (08/14-15).
+The following chapter describes how our solution matches the typical architecture of an IoT Platform.
 Core Elements of an IoT Platform are 
 Device Management: Home Assistant is the central node for all involved devices. All sensors and the Philips Hue are integrated directly, while mobiles of students and lecturers are integrated via the Home Assistant REST API and the Telegram / Web site frontend. New devices can easily be integrated.
 Business Rules: The business rules of our IoT solution are split into Telegram-related rules (like reacting to user commands received by the Telegram bot) and other logic. Telegram-related rules are handled in a Python script that runs on the Raspberry Pi, whereas all other business rules are defined in the automations.yaml file and processed in Home Assistant.
