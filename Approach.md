@@ -2,6 +2,16 @@
 
 According to the principle “Build what you use. Use what you build” the project is part of Living Lab Environment of the Herman Hollerith Centre (HHZ) which aims to bundle different IoT projects created by students at HHZ aiming to improve Teaching and Learning. This project was produced during the elective subject IoT and its Hackathon in 2017.
 
+### Organization
+
+Our team consisted of the following members:
+* Julia Hain – Telegram Bot Scripting, Orchestration, Presentation
+* Jutta Degele – Scoring, Dashboard, Webpage Development, Backend
+* Manh Phi Nguyen – Architecture, Backend, Notifications, Philips Hue
+* Sascha Krauss – Service Discovery, Service Modeling Methods, Documentation
+The roles were initially defined based on the respective prior knowledge and clarified during the course of the hackathon. All tasks were carried out in one room with all team members present working face-to-face. This enabled us to discuss problems and find solutions without any delays.
+
+
 ### Development Method
 
 For the Hackathon we used an adjusted scrum approach. Forefront we defined the project goal, designed a Value Proposition Canvas, a Business Model Canvas and a business process. Based on this information we defined the user stories.
