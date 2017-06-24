@@ -8,6 +8,8 @@ Cognitive performance is influenced by multiple factors such as lighting, air qu
 
 ## Table of Contents ##
 
+[[Approach|Approach]]
+
 [[Project Goal|Project Goal]]
 
 [[Service Design|Service Design]]
