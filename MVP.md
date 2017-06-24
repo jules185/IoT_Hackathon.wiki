@@ -48,11 +48,17 @@ The dashboard consists of the following items:
 * Break score in Points (Calculation see Nassi-Shneiderman Diagramm)
 * Break Request Count: Number of breaks requested via bot or web page since the lecture started
 
-//picture
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_1.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_2.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_3.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_4.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_5.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_6.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_7.png)
 
 If the break score gets too high a notification is shown on the dashboard:
 
-//picture
+![Notification](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Notification.png)
 
 These notifications are also available for too high CO2 levels and when it is too dark in the room.
 
