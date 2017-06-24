@@ -40,6 +40,8 @@ This is what the commands look like in the Telegram app:
 The bot is responsive, every time he receives a command he send a response to the requestor:
 
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_1.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_8.png)
+![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_9.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_5.png)
 
 The bot can also respond to prohibited or unknonwn messages: 
