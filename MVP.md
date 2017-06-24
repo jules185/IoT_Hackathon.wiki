@@ -29,10 +29,14 @@ Lecturer can use:
     
 ![Telegram Bot Start](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Start.png)
 
+![Bot Commands](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Command.png)
+
 **Lecturer Dashboard**
 The lecturer dashboard was created in Home Assistant using available components, the configuration file and a python script coordinating the interaction between the bot and the dashboard.
 
-//picture
+![Lecturer Dashboard StayFocussed Inactive](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Lecturer_Dashboard1.png)
+![Lecturer Dashboard Active](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Lecturer_Dashboard2.png)
+
 
 The dashboard consists of the following items:
 * brightness sensor in lux
