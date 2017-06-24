@@ -20,7 +20,7 @@ The user stories were written into a Trello Board, which uses Kanban and the car
 
 ![Trello Board](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Approach/Trello%20Board.png)
 
-During development we discussed our progress in an one hourly stand up meeting. Here we also talked about problems and future tasks. To stay in sync and to document our project we created a github repository, which also contains the complete project: https://github.com/jules185/IoT_Hackathon
+During development we discussed our progress in an one hourly stand up meeting. Here we also talked about problems and future tasks. To stay in sync and to document our project we created [this](https://github.com/jules185/IoT_Hackathon) github repository, which also contains the complete project.
 
 Ad Hoc communication between the group members during the project was done in a Telegram group.
 
