@@ -1,4 +1,4 @@
-### Welcome to the IoT Hackathon Wiki! ###
+### Welcome to the IoT Hackathon Wiki of StayFocussed! ###
 
 
 
