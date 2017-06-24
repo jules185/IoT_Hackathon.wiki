@@ -18,9 +18,9 @@ The page is accessible via every device running a browser.
 
 The StayFocussed bot (https://telegram.me/stayfocussed_bot) can be used from the Telegram Messenger, which is available for mobile and PC. When the bot is accessed the first time the student and lecturer have to click start activate the bot such that he is allowed to send messages to the user. A welcome message explains the available bot commands which are for students:
     
-* /register - Sign up for recent lecture
-* /break - Request a break (is allowed every 90 minutes)
-* /unregister - Unregister from recent lecture and messages
+    /register - Sign up for recent lecture
+    /break - Request a break (is allowed every 90 minutes)
+    /unregister - Unregister from recent lecture and messages
 When Students are registered they receive messages when the lecture start and stops.
 Lecturer can use:
 * /start_lecture - Starts a new lecture interval
