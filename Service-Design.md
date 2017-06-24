@@ -2,7 +2,7 @@ The initial idea of StayFocussed came up during an half hourly team brainstormin
 
 ### Value Proposition Canvas
 
-![Value Proposition Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/VPC.jpg)
+![Value Proposition Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/VPC.jpg)
 
 We identified the time between breaks as an important factor to improve concentration and learning, which is often forgotten by lecturers. This is proven by several researchers, here two examples  
 * Atsunori Ariga, Alejandro Lleras. Brief and rare mental 'breaks' keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements. Cognition, 2011; DOI: 10.1016/j.cognition.2010.12.007
@@ -18,7 +18,7 @@ The finished product will be used at the HHZ. Nevertheless the service could be 
 
 The following BPMN diagram describes the overall business process of the MVP. “Student registers” and the “Scoring Process” are modeled as subprocesses. Students have the ability to request a break via StayFocussed using a web page showing a button to request a break or a Telegram Bot. Lecturer can control the system via the Home Assistant Dashboard or the Telegram Bot.
 
-![BPMN Diagram](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/BPMN.png)
+![BPMN Diagram](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/BPMN.png)
 
 ### User Stories
 
@@ -38,7 +38,7 @@ The following BPMN diagram describes the overall business process of the MVP. �
 
 ### Scoring Logic
 
-![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Service%20Design/Scoring%20Logic.png)
+![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Scoring%20Logic.png)
 
 he centerpiece of the StayFocussed service is its scoring logic. The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
 Timer
