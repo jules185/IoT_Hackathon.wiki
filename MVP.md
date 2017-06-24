@@ -36,7 +36,6 @@ This is what the commands look like in the Telegram app:
 ![Telegram Bot Start](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Start.png)
 ![Bot Commands](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/TelegramBot_Command.png)
 ![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_3.png)
-![Bot Conversation](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/MVP/Bot_Conversation_4.png)
 
 The bot is responsive, every time he receives a command he send a response to the requestor:
 
