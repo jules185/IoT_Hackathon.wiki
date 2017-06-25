@@ -7,33 +7,3 @@ Cognitive performance is influenced by multiple factors such as lighting, air qu
 Additionally, our goal was to build a service based on our solution. Therefore, we have applied several scientific methods such as Business Model Canvas, Value Proposition Canvas and Business Process Modeling.
 
 ![mockup](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Overview_Mockup.PNG)
-
-## Table of Contents ##
-
-[[01) Project Goal|01) Project Goal]]
-
-[[02) Organization|02) Organization]]
-
-[[03) Service Design|03) Service Design]]
-
-[[04) Approach|04) Approach]]
-
-[[05) Architecture|05) Architecture]]
-
-[[06) Implementation|06) Implementation]]
-
-[[07) MVP|07) MVP]]
-
-[[08) IoT Methods|08) IoT Methods]]
-
-[[09) IoT Design Principles|09) IoT Design Principles]]
-
-[[10) Service Discovery|10) Service Discovery]]
-
-[[11) Outlook|11) Outlook]]
-
-[[12) Lessons Learned|12) Lessons Learned]]
-
-[[13) Presentation|13) Presentation]]
-
-[[14) Sources|14) Sources]]
