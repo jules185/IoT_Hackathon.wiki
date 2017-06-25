@@ -42,7 +42,7 @@ The centerpiece of the StayFocussed service is its scoring logic. The impact of 
 
 ![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Scoring%20Logic.png)
 
-Influences of brightness and CO2 concentration on the human body are well-known and subject to numerous publications and regulations. Too high CO2 concentrations result in headaches, tiredness, dizziness and lack of concentration [UBA08]. Furthermore, it was proven that a rising CO2 concentration increases the risk of contagion [Ha10]. 
+Influences of brightness and CO2 concentration on the human body are well-known and subject to numerous publications and regulations. Too high CO2 concentrations result in headaches, tiredness, dizziness and lack of concentration [EA08]. Furthermore, it was proven that a rising CO2 concentration increases the risk of contagion [Ha10]. 
 Brightness on the other hand, or the lack of it, has also influences on mood, physical welfare (e.g. headaches, watery and burning eyes) and performance [WB04]. Therefore, we defined our scoring thresholds for brightness and CO2 on guidelines of the German Federal Ministry of Labour and Social Affairs [LSA14] and the German Environment Agency [EA08].
 
 **Timer**
