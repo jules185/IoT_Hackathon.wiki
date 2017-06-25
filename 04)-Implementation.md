@@ -12,21 +12,21 @@
  
 ## Home Assistant Configuration
  
-#### 1. Overview of project-relevant Home Assistant configuration files:
+#### 1. Overview of project-relevant Home Assistant configuration files
 * **configuration.yaml**: Main configuration file, contains general information as well as integrated components and links to the files that define customizations, groups, automations and sensors
 * **customized.yaml**: Definition of display names for certain entities
 * **groups.yaml**: Grouping of sensors and further groups, definition of what is shown on the dashboard
 * **sensors.yaml**: Integration of sensors, definition of individual templates (Note: as the scoring logic is implemented using templates, it can also be found in the sensors.yaml file)
 * **automations.yaml**: Implementation of automated actions (e.g. notifications)
 
-#### 2. Define necessary sensors in sensors.yaml and configuration.yaml:
+#### 2. Define necessary sensors in sensors.yaml and configuration.yaml
 * Air quality (mysensors in configuration.yaml)
 * Brightness (mysensors in configuration.yaml)
 * Timer (template in sensors.yaml)
 * Break score (template in sensors.yaml)
 * Break request count (template in sensors.yaml)
 
-#### 3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor:
+#### 3. Define new tab in groups.yaml for StayFocussed with cards for sensors and a lecture monitor
 ```
 lecturemonitor:
     name: Lecture status
@@ -56,7 +56,7 @@ We defined a statistics sensor in Home Assistant that keeps track of the “brea
 >**Solution:** To ensure that the statistic sensor is permanently resetted, we created an automation that restarts Home Assistant after the end of a lecture interval.
  
 
-#### 5. Make sure that users can only send one break request per lecture period:
+#### 5. Make sure that users can only send one break request per lecture period
 
 **Website:** The button “Request Break” is disabled after clicking. A countdown shows when the next break can be requested (after 90 minutes). Using “localStorage” prevents a simple bypassing of this measure by refreshing.
 
@@ -101,7 +101,7 @@ In order to avoid any misuse of the break request functionality, we have impleme
 >**Remark:** for a more detailed description of the functionality of and logic behind the Bot, see section “Telegram Bot Script”
 
 ## Telegram Bot Script
-### 1. General Info:
+### 1. General Info
 
 The Telegram Bot @stayfocussed_bot is powered by the Python script “TelegramBotSkript.py”. The script runs on the Raspberry Pi. Ideally, it should be run whenever the Pi is up and running (executed at boot). As long as the script is not running, commands can be send to the bot, but it will not react in any way. When the script is started, the bot will process all updates sent to the bot within the last 24h. This limitation is due to the fact that Telegram does not keep the updates longer than that. It is recommended not to spam the bot, as it will reply to every single message received when running.
 
