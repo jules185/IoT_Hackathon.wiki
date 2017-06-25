@@ -1,10 +1,10 @@
-The initial idea of StayFocussed came up during an half hourly team brainstorming. To find a solution offering with the right value to our target groups of lecturer and students we used the Value Proposition Canvas as a method to define our service.
+The initial idea of StayFocussed came up during an half hourly team brainstorming. To find a solution offering with the right value to our target groups of lecturers and students we used the Value Proposition Canvas as a method to define our service.
 
 ### Value Proposition Canvas
 
 ![Value Proposition Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/VPC.jpg)
 
-We identified the time between breaks as an important factor to improve concentration and learning, which is often forgotten by lecturers. This is proven by several researchers, here two examples  
+We identified the time between breaks as an important factor to improve concentration and learning, which is often forgotten by lecturers. This is proven by several researchers, here two examples:  
 * Atsunori Ariga, Alejandro Lleras. Brief and rare mental 'breaks' keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements. Cognition, 2011; DOI: 10.1016/j.cognition.2010.12.007
 * Huffington Post. You’ve Been Taking Breaks All Wrong. Here’s How To Do It Right. http://www.huffingtonpost.com/2013/12/19/youve-been-taking-breaks-_n_4453448.html
  
@@ -12,11 +12,11 @@ Furthermore we monitor user mood, brightness and CO2 level of the room.
 
 ### Business Model Canvas
 
-The finished product will be used at the HHZ. Nevertheless the service could be offered to other universities or companies. The Business Model Canvas describes how a possible business model based on the service could look like. Our Business Model Canvas explicitly focuses on HHZ.
+The finished product will be used at the HHZ. Nevertheless the service could be offered to other universities or companies as well. The Business Model Canvas describes how a possible business model based on the service could look like. Our Business Model Canvas explicitly focusses on HHZ.
 
 ![Business Model Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/BMC.PNG)
 
-The following BPMN diagram describes the overall business process of the MVP. “Student registers” and the “Scoring Process” are modeled as subprocesses. Students have the ability to request a break via StayFocussed using a web page showing a button to request a break or a Telegram Bot. Lecturer can control the system via the Home Assistant Dashboard or the Telegram Bot.
+The following BPMN diagram describes the overall business process of the MVP. “Student registers” and the “Scoring Process” are modeled as subprocesses. Students have the ability to request a break via StayFocussed using a web page showing a button to request a break or a Telegram Bot. Lecturers can control the system via the Home Assistant Dashboard or the Telegram Bot.
 
 ![BPMN Diagram](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/BPMN.png)
 
@@ -32,8 +32,8 @@ The following BPMN diagram describes the overall business process of the MVP. �
 * Students receive message that lecture starts again (come back from coffee pot ;) ).
 * Students can unregister from lecture notifications in the Telegram Bot
 * Score is calculated based upon user input, sensor input and timer
-* Score is resetted when lecture interval starts over
-* Students are automatically unregistered every day at 12 pm.
+* Score is reset when lecture interval starts over
+* Students are automatically unregistered every day at midnight.
 * The user input is documented in a separate log file.
 
 ### Scoring Logic
@@ -41,7 +41,7 @@ The following BPMN diagram describes the overall business process of the MVP. �
 The centerpiece of the StayFocussed service is its scoring logic. 
 
 Influences of brightness and CO2 concentration on the human body are well-known and subject to numerous publications and regulations. Too high CO2 concentrations result in headaches, tiredness, dizziness and lack of concentration [EA08]. Furthermore, it was proven that a rising CO2 concentration increases the risk of contagion [Ha10]. 
-Brightness on the other hand, or the lack of it, has also influences on mood, physical welfare (e.g. headaches, watery and burning eyes) and performance [WB04]. Therefore, we defined our scoring thresholds for brightness and CO2 on guidelines of the German Federal Ministry of Labour and Social Affairs [LSA14] and the German Environment Agency [EA08].
+Brightness on the other hand, or the lack of it, has also influences on mood, physical welfare (e.g. headaches, watery and burning eyes) and performance [WB04]. Therefore, we defined our scoring thresholds for brightness and CO2 based on guidelines of the German Federal Ministry of Labour and Social Affairs [LSA14] and the German Environment Agency [EA08].
 
 The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
 
