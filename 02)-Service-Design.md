@@ -41,19 +41,20 @@ The following BPMN diagram describes the overall business process of the MVP. â€
 ![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Scoring%20Logic.png)
 
 he centerpiece of the StayFocussed service is its scoring logic. The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
-Timer
+
+**Timer**
 * 1 min (+ 1 Point)
 
-User Input
+**User Input**
 * Website Button Click (+ 5 Points)  (Button blocked for 90 minutes)
 * Telegram Bot Command (+ 5 Points) (Command blocked until lecture is restarted)
 
-Brightness
+**Brightness**
 * Bright > 600 lux  (+ 0 Points)
 * Medium 200 - 600 lux (+ 10 Points)
 * Dark < 200 lux (+ 20 Points)
 
-Air Quality (CO2)
+**Air Quality (CO2)**
 * Good Quality < 600 ppm (+ 0 Points)
 * Medium Quality 600 - 1000 ppm (+25 Points)
 * Bad Quality > 1000 ppm (+ 50 Points)
