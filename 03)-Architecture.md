@@ -1,12 +1,12 @@
 The StayFocussed project is based upon the pre-existing hardware setup from the long-term HHZ IoT project.
 
 ### Used Hardware
-* CO2 Sensor
-* Brightness Sensor
+* CO2 Sensor: MQ135
+* Brightness Sensor: BH1750
 * Philips Hue
-* Raspberry Pi 3 (Home Assistant, Web Server installed)
+* Raspberry Pi 3 running Home-Assistant (0.35.3) on Raspbian Jessie Lite (Kernel 4.4)
 * Gateway (Arduino Nano)
-* Radio Module
+* Radio Module: NRF24L01+
 
 ### Decision to use Home Assistant
 
