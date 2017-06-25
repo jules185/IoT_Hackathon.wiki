@@ -10,15 +10,15 @@ Additionally, our goal was to build a service based on our solution. Therefore, 
 
 ## Table of Contents ##
 
-[[1_Project Goal|Project Goal]]
+[[1_Project Goal|1_Project Goal]]
 
-[[2_Organization|Organization]]
+[[2_Organization|2_Organization]]
 
-[[3_Service Design|Service Design]]
+[[3_Service Design|3_Service Design]]
 
-[[4_Approach|Approach]]
+[[4_Approach|4_Approach]]
 
-[[5_Architecture|Architecture]]
+[[5_Architecture|5_Architecture]]
 
 [[6_Implementation|6_Implementation]]
 
