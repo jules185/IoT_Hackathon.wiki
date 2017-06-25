@@ -12,7 +12,7 @@ Furthermore we monitor user mood, brightness and CO2 level of the room.
 
 ### Business Model Canvas
 
-The finished product will be used at the HHZ. Nevertheless the service could be offered to further universities or could be offered to companies having office workers. The Business Model Canvas describes how a possible business model based on the service could look like.
+The finished product will be used at the HHZ. Nevertheless the service could be offered to other universities or companies. The Business Model Canvas describes how a possible business model based on the service could look like. Our Business Model Canvas explicitly focuses on HHZ.
 
 ![Business Model Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/BMC.PNG)
 
