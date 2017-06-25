@@ -40,7 +40,7 @@ The following BPMN diagram describes the overall business process of the MVP. â€
 
 ![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Scoring%20Logic.png)
 
-he centerpiece of the StayFocussed service is its scoring logic. The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
+The centerpiece of the StayFocussed service is its scoring logic. The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
 
 **Timer**
 * 1 min (+ 1 Point)
