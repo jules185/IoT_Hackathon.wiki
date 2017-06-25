@@ -1,13 +1,11 @@
 ### Documents
-[EA08]    German Environment Agency: Gesundheitliche Bewertung von Kohlendioxid in der Innenraumluft, Springer Medizin Verlag, 2008. Available at: 
+[EA08]    German Environment Agency: Gesundheitliche Bewertung von Kohlendioxid in der Innenraumluft. Springer Medizin Verlag, Berlin, 2008. Available at: https://www.umweltbundesamt.de/sites/default/files/medien/pdfs/kohlendioxid_2008.pdf
 
-[Ha10]
+[Ha10]    Hartwig, M.: Zu viel CO2 - Dicke Luft in deutschen Klassenzimmern. Spiegel Online, 2010. Available at: http://www.spiegel.de/lebenundlernen/schule/zu-viel-co2-dicke-luft-in-deutschen-klassenzimmern-a-724364.html
 
-[LSA14]
+[LSA14]    German Federal Ministry of Labour and Social Affairs: ASR A3.4 "Beleuchtung". In GMBI 2014, Carl Heymanns, Cologne, S. 287. Available at: https://www.baua.de/DE/Angebote/Rechtstexte-und-Technische-Regeln/Regelwerk/ASR/pdf/ASR-A3-4.pdf?__blob=publicationFile
 
-[UBA08]
-
-[WB04]
+[WB04]    Weber-Bensch, J.: Auswirkungen von Licht und Beleuchtung beim Sehen am Bildschirm. Ergo Online, 2004. Available at: http://www.ergo-online.de/site.aspx?url=html/ergo_online_tipps/sehbedingungen_selbst_beeinfl/welche_auswirkungen_haben_lic.htm
 
 ### Icons
 * <div>Icons made by <a href="http://www.freepik.com" title="Freepik">Freepik</a> from <a href="http://www.flaticon.com" title="Flaticon">www.flaticon.com</a> is licensed by <a href="http://creativecommons.org/licenses/by/3.0/" title="Creative Commons BY 3.0" target="_blank">CC 3.0 BY</a></div>
