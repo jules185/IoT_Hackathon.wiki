@@ -60,7 +60,7 @@ The centerpiece of the StayFocussed service is its scoring logic. The impact of 
 * Medium Quality 600 - 1000 ppm (+25 Points)
 * Bad Quality > 1000 ppm (+ 50 Points)
 
-**Output (based on the score):**
+**Output (based on the score)**
 
 A score above 100 leads to a notification on the Home Assistant Dashboard. If no measure is taken and the score continues to rise, another notification will appear at 150 points. Further suggestions, like opening the window or turning on lights are made upon the CO2 level or brightness.
 Furthermore, a Philips Hue in the lecture room acts as traffic light indicator of the break score. A break score less than 50 points will result in green light, 50-100 points in yellow and scores greater than 100 will trigger red light.
