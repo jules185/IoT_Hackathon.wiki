@@ -6,7 +6,7 @@ Cognitive performance is influenced by multiple factors such as lighting, air qu
 
 Additionally, our goal was to build a service based on our solution. Therefore, we have applied several scientific methods such as Business Model Canvas, Value Proposition Canvas and Business Process Modeling.
 
-![mockup](https://user-images.githubusercontent.com/8709386/27508028-3f221dda-58dd-11e7-8648-593f592cf18c.PNG)
+![mockup](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Overview_Mockup.PNG)
 
 ## Table of Contents ##
 
