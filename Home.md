@@ -20,20 +20,20 @@ Additionally, our goal was to build a service based on our solution. Therefore, 
 
 [[05) Architecture|05) Architecture]]
 
-[[Implementation|06) Implementation]]
+[[06) Implementation|06) Implementation]]
 
-[[MVP|07) MVP]]
+[[07) MVP|07) MVP]]
 
-[[IoT Methods|08) IoT Methods]]
+[[08) IoT Methods|08) IoT Methods]]
 
-[[IoT Design Principles|09) IoT Design Principles]]
+[[09) IoT Design Principles|09) IoT Design Principles]]
 
-[[Service Discovery|10) Service Discovery]]
+[[10) Service Discovery|10) Service Discovery]]
 
-[[Outlook|11) Outlook]]
+[[11) Outlook|11) Outlook]]
 
-[[Lessons Learned|12) Lessons Learned]]
+[[12) Lessons Learned|12) Lessons Learned]]
 
-[[Presentation|13) Presentation]]
+[[13) Presentation|13) Presentation]]
 
-[[Sources|14) Sources]]
+[[14) Sources|14) Sources]]
