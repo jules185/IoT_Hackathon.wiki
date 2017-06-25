@@ -65,7 +65,7 @@ We defined a statistics sensor in Home Assistant that keeps track of the “brea
 
 #### 6. Calculation of the break score
 
-The break score is calculated in Home Assistant ad hoc by checking different factors, namely time in minutes, received break requests \* 5 and the quality of air and light. The calculation takes place in a value template in sensors.yaml and uses JINJA2 logic expressions.
+The break score is calculated in Home Assistant ad hoc by checking different factors, namely time in minutes, received break requests and the quality of air and light and adding the corresponding points to the score. The calculation takes place in a value template in sensors.yaml and uses JINJA2 logic expressions.
 
 
 #### 7. Notifications
