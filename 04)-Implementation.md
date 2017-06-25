@@ -38,7 +38,7 @@ lecturemonitor:
 ```
 ![Lecture monitor group](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Implementation/lecturemonitor_group.png?raw=true)
 
-#### 4. Implement break request recognition:
+#### 4. Implement break request recognition
 
 Break requests are possible via Telegram bot and via a website. To track both sources, a “breakrequest” dummy switch in Home Assistant is used that can be toggled by sending a service request to the Home Assistant REST-API. This switch is hidden, so it can’t be toggled directly via Home Assistant. In case of the website input, the toggling is done with a button with underlying AJAX in Javascript:
 ```javascript
@@ -63,12 +63,12 @@ We defined a statistics sensor in Home Assistant that keeps track of the “brea
 **Telegram Bot Script:** The UserID of every user sending a break request is stored in an array. Every time a new request arrives, the ID is compared with the already stored IDs. Only requests by users who have not yet been stored are processed.
 
 
-#### 6. Calculation of the break score:
+#### 6. Calculation of the break score
 
 The break score is calculated in Home Assistant ad hoc by checking different factors, namely time in minutes, received break requests \* 5 and the quality of air and light. The calculation takes place in a value template in sensors.yaml and uses JINJA2 logic expressions.
 
 
-#### 7. Notifications:
+#### 7. Notifications
 
 **Home Assistant:** Notifications are published to the Home Assistant dashboard at 192.168.1.135:8123 using the built-in notify component of Home Assistant. The user is presented a panel which contains information on call to actions and recommendations. Notifications are sent based on the priorly defined thresholds for the break score.
 
@@ -76,7 +76,7 @@ The break score is calculated in Home Assistant ad hoc by checking different fac
 >**Remark:** Though far from ideal, the approach of pulling the current status from Home Assistent every iteration (every 10-15 seconds) was necessary as Home Assistant proved unable to send a notification to a Telegram Bot (only to a single user with a distinct user id) and the time remaining in the hackathon was insufficient for implementing a MQTT-based approach.
 
 
-#### 8. Philips Hue:
+#### 8. Philips Hue
 
 The current condition is also visualized based on different colors with help of a Philips Hue lamp. The lamp is integrated into the Home Assistant landscape using a given API. Color changes are defined in the automations.yaml, where a break score of
 ```
@@ -107,9 +107,9 @@ The Telegram Bot @stayfocussed_bot is powered by the Python script “TelegramBo
 
 The Bot will only react usefully to the five commands specified in the section “Telegram Bot” as well as to status changes it detects in Home Assistant. Any other messages a user sends to the bot will result in the message “invalid input. please use one of the commands found under /”. This was chosen so that spamming of non-bot related messages will be discouraged as the user will likely get bored with receiving the same boring response every time.
 
-### 2. Script Logic:
+### 2. Script Logic
 
-#### Design Principles:
+#### Design Principles
 
 Authorization: Users are distinguished into professors and students. Both can request breaks, but only professors can start and end the lectures while only students can register and unregister as such.
 
@@ -121,11 +121,11 @@ Register/unregister: students must register as a student if they want to request
 
 Notifications: Only one notification will be sent to alert the professor and students about worsening conditions upon the corresponding value crossing the threshold. This was chosen to avoid too frequent interruptions of the lecture.
 
-#### Detailed Description:
+#### Detailed Description
 
 The Script runs in an infinite loop. Each loop contains two steps. First, messages from users via Telegram are handled. Second, the current status in Home Assistant is checked and any changes compared to the last check are handled. Whenever any message to the users is triggered, a log entry is also created in the “TelegramBot.log” file.
 
-**User Input via Telegram:**
+**User Input via Telegram**
 
 It regularly pulls updates from Telegram. Updates in this script include all messages sent to the StayFocussed Bot since the last message handled by the script.
 
@@ -140,17 +140,17 @@ If a “/start_lecture” or “/stop_lecture” command is received, it is chec
 If a “/register” or “/unregister” command is received, it is checked whether the user sending the command is already in the students list. If they are known as a student, depending on their input, they will receive a message that they are already registered or they will be removed from the students list and receive an according message. If the user trying to (un)register is a professor, they will receive a message stating they cannot (un)register as a student. If the user is neither listed as a professor nor as a student, they will be registered in the students list and receive a confirmation message or, respectively, receive a message saying they cannot unregister as they are not registered in the first place.
 If a message is received which contains none of the aforementioned commands, a message will be sent to the user, stating that an invalid input was given and referring to the commands for further communication.
 
-**Home Assistant Changes:**
+**Home Assistant Changes**
 
 After any user inputs via Telegram have been handled, the script checks for changes in Home Assistant. It first checks whether the lecture status has changed. If the status differs from the last status recorded by the script, an update is sent to the Telegram bot to be processed during the next round of message handling which contains the information that the lecture button was toggled in Home Assistant. The update will at that time cause the script to check whether the lecture button was set to “on” or “off” and send the corresponding message that the lecture was started or stopped, respectively.
 
 Next, it is checked whether any of the scores have crossed their thresholds. It is checked whether or not the break score is below 100 points, the brightness exceeds 200 lux and the air quality is below 900 ppm. If that is the case, nothing happens. Otherwise, it is checked whether the limit had already been exceeded previously. If it had, a message has already been sent and again, nothing happens. If the limit is exceeded for the first time since the lecture was started, however, an update is sent to the Telegram bot to be processed during the next round of message handling that contains the information that the respective value has crossed the threshold. Depending on which threshold was crossed, a message will be sent out to all users that a break should be taken, the lights should be turned on or the windows opened.
 
-**Error Handling:**
+**Error Handling**
 
 There is a try-except clause encapsulating the part which checks for Home Assistant changes as well as the one which handles the Telegram updates and in the course of that might need to communicate with Home Assistant. This is due to the fact that in order to permanently reset sensor data (more precisely, the break request counter), Home Assistant unfortunately needs to be rebooted every time the lecture is turned off via the respective Home Assistant button. Exception handling is thus necessary to prevent the script from running into an error when Home Assistant is not available and thus does not respond.
 
->**Remark:** also see code (incl. explanatory comments in the TelegramBotSkript.py in our Git Repo at https://github.com/jules185/IoT_Hackathon/tree/master/Deliverables/Telegram-Integration)
+>**Remark** also see code (incl. explanatory comments in the TelegramBotSkript.py in our Git Repo at https://github.com/jules185/IoT_Hackathon/tree/master/Deliverables/Telegram-Integration)
 
 **Logfile**
 
