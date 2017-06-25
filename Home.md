@@ -10,30 +10,30 @@ Additionally, our goal was to build a service based on our solution. Therefore, 
 
 ## Table of Contents ##
 
-[[1_Project Goal|1_Project Goal]]
+[[01) Project Goal|01) Project Goal]]
 
-[[2_Organization|2_Organization]]
+[[02) Organization|02) Organization]]
 
-[[3_Service Design|3_Service Design]]
+[[03) Service Design|03) Service Design]]
 
-[[4_Approach|4_Approach]]
+[[04) Approach|04) Approach]]
 
-[[5_Architecture|5_Architecture]]
+[[05) Architecture|05) Architecture]]
 
-[[6_Implementation|6_Implementation]]
+[[Implementation|06) Implementation]]
 
-[[7_MVP|7_MVP]]
+[[MVP|07) MVP]]
 
-[[8_IoT Methods|8_IoT Methods]]
+[[IoT Methods|08) IoT Methods]]
 
-[[9_IoT Design Principles|9_IoT Design Principles]]
+[[IoT Design Principles|09) IoT Design Principles]]
 
-[[10_Service Discovery|10_Service Discovery]]
+[[Service Discovery|10) Service Discovery]]
 
-[[Outlook|11_Outlook]]
+[[Outlook|11) Outlook]]
 
-[[Lessons Learned|12_Lessons Learned]]
+[[Lessons Learned|12) Lessons Learned]]
 
-[[Presentation|13_Presentation]]
+[[Presentation|13) Presentation]]
 
-[[Sources|14_Sources]]
+[[Sources|14) Sources]]
