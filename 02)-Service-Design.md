@@ -42,11 +42,11 @@ The following BPMN diagram describes the overall business process of the MVP. â€
 
 he centerpiece of the StayFocussed service is its scoring logic. The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
 Timer
-* 1 min (1 Pt)
+* 1 min (+ 1 Point)
 
 User Input
-* Website Button Click (5 Pt)  (Button blocked for 90 minutes)
-* Telegram Bot Command (5 Pt) (Command blocked until lecture is restarted)
+* Website Button Click (+ 5 Points)  (Button blocked for 90 minutes)
+* Telegram Bot Command (+ 5 Points) (Command blocked until lecture is restarted)
 
 Brightness
 * Bright > 600 lux  (+ 0 Points)
