@@ -53,7 +53,7 @@ We defined a statistics sensor in Home Assistant that keeps track of the “brea
  
 >**Issue:** The statistics sensor (which is responsible for the break request count) has to be set to 0 after the end of a lecture interval. Unfortunately, overwriting the count value only works temporarily and the old count value will be reloaded after the breakrequest switch is toggled again.
  
->**Solution:** To ensure that the statistic sensor is permanently resetted, we created an automation that restarts Home Assistant after the end of a lecture interval.
+>**Solution:** To ensure that the statistic sensor is permanently reset, we created an automation that restarts Home Assistant after the end of a lecture interval.
  
 
 #### 5. Make sure that users can only send one break request per lecture period
