@@ -38,20 +38,22 @@ The following BPMN diagram describes the overall business process of the MVP. â€
 
 ### Scoring Logic
 
-![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Scoring%20Logic.png)
-
 The centerpiece of the StayFocussed service is its scoring logic. The impact of the different input parameters is defined as follows. The Nassi-Shneiderman-Diagram describes the scoring logic.
 
+![Scoring Logic](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/Scoring%20Logic.png)
+
+Influences of brightness and CO2 concentration on the human body are well-known and subject to numerous publications and regulations. Too high CO2 concentrations result in headaches, tiredness, dizziness and lack of concentration [UBA08]. Furthermore, it was proven that a rising CO2 concentration increases the risk of contagion [Ha10]. 
+Brightness on the other hand, or the lack of it, has also influences on mood, physical welfare (e.g. headaches, watery and burning eyes) and performance [WB04]. Therefore, we defined our scoring thresholds for brightness and CO2 on guidelines of the German Federal Ministry of Labour and Social Affairs [LSA14] and the German Environment Agency [EA08].
 
 **Timer**
 * 1 min (+ 1 Point)
 
 **User Input**
-* Website Button Click (+ 5 Points)  (Button blocked for 90 minutes)
+* Website Button Click (+ 5 Points) (Button blocked for 90 minutes)
 * Telegram Bot Command (+ 5 Points) (Command blocked until lecture is restarted)
 
 **Brightness**
-* Bright > 600 lux  (+ 0 Points)
+* Bright > 600 lux (+ 0 Points)
 * Medium 200 - 600 lux (+ 10 Points)
 * Dark < 200 lux (+ 20 Points)
 
