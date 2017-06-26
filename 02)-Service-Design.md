@@ -26,15 +26,15 @@ The following BPMN diagram describes the overall business process of the MVP. â€
 * Students can register to Telegram Bot to send break requests and get break notifications
 * Students can request break via Telegram Bot or web page (request are limited to one every 90 minutes)
 * Lecturer can see sensor data of brightness and CO2 level, number of user inputs and StayFocussed score on a dashboard
-* Lecturer receives message via Telegram Bot about status of StayFocussed Index and suggestions which measures should be taken
-* Lecturer receives message via Notifications on the dashboard about status of StayFocussed index and Suggestions which measures should be taken
+* Lecturer receives message via Telegram Bot about status of StayFocussed Index and suggestions which measures to be taken
+* Lecturer receives message via Notifications on the dashboard about status of StayFocussed index and suggestions which measures to be taken
 * Lecturer can stop lecture interval and starts new lecture after break in the dashboard or via Telegram Bot
-* Students receive message that lecture starts again (come back from coffee pot ;) ).
+* Students receive message that lecture starts again
 * Students can unregister from lecture notifications in the Telegram Bot
 * Score is calculated based upon user input, sensor input and timer
 * Score is reset when lecture interval starts over
-* Students are automatically unregistered every day at midnight.
-* The user input is documented in a separate log file.
+* Students are automatically unregistered every day at midnight
+* The user input is documented in a separate log file
 
 ### Scoring Logic
 
