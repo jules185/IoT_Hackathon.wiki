@@ -56,14 +56,14 @@ The impact of the different input parameters is defined as follows. The Nassi-Sh
 * Telegram Bot Command (+ 5 Points) (Command blocked until lecture is restarted)
 
 **Brightness**
-* Bright > 600 lux (+ 0 Points)
-* Medium 200 - 600 lux (+ 10 Points)
-* Dark < 200 lux (+ 20 Points)
+* Bright: > 600 lux (+ 0 Points)
+* Medium: 200 - 600 lux (+ 10 Points)
+* Dark: < 200 lux (+ 20 Points)
 
 **Air Quality (CO2)**
-* Good Quality < 600 ppm (+ 0 Points)
-* Medium Quality 600 - 1000 ppm (+25 Points)
-* Bad Quality > 1000 ppm (+ 50 Points)
+* Good quality: < 600 ppm (+ 0 Points)
+* Medium quality: 600 - 1000 ppm (+25 Points)
+* Bad quality: > 1000 ppm (+ 50 Points)
 
 **Output (based on the score)**
 
