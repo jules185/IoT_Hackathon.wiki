@@ -93,6 +93,7 @@ In order to avoid any misuse of the break request functionality, we have impleme
 1. Created new bot via @BotFather in Telegram
 2. Defined name (StayFocussed), username (@stayfocussed_bot) and description
 3. Bot offers different commands, respective actions are implemented in a Python script
+
     
     /break: requests a break (complement to the button on the Website)
     /register: registers user as a student (needed to receive messages from the bot)
@@ -100,6 +101,7 @@ In order to avoid any misuse of the break request functionality, we have impleme
     /start_lecture: starts the lecture via remotely toggling the respective button in Home Assistant (can only be used by professors)
     /stop_lecture: stops the lecture via remotely toggling the respective button in Home Assistant (can only be used by professors)
     
+
 >**Remark:** for a more detailed description of the functionality of and logic behind the Bot, see section “Telegram Bot Script”
 
 ## Telegram Bot Script
