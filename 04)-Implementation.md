@@ -118,7 +118,7 @@ Break Requests: Only one request per user per part of the lecture (function will
 
 Start/stop lecture: Only professors can start or stop the lecture.
 
-Register/unregister: students must register as a student if they want to request breaks and receive notifications. If they do not wish to receive further notifications, they will need to unregister.
+Register/unregister: Students must register as a student if they want to request breaks and receive notifications. If they do not wish to receive further notifications, they will need to unregister.
 
 Notifications: Only one notification will be sent to alert the professor and students about worsening conditions upon the corresponding value crossing the threshold. This was chosen to avoid too frequent interruptions of the lecture.
 
