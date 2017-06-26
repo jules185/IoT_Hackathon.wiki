@@ -23,7 +23,7 @@ During development we discussed our progress in an one hourly stand up meeting. 
 
 Ad Hoc communication between the group members during the project was done in person as well as in a Telegram group.
 
-During the hackathon we used the following further tools:
+During the hackathon we used the following tools:
 * Signavio (BPMN Diagram)
 * StruktEd (Nassi-Shneiderman Diagram)
 * PuTTY (Remote Access on Raspberry Pi)
