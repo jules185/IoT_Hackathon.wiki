@@ -82,7 +82,7 @@ The current condition is also visualized based on different colors with help of 
 ```
 0 - 50 equals to green,
 50 - 100 equals to orange and
-> 100 equals to red
+> 100 equals to red.
 ```
 ## Website
 We have implemented a website which can be used by students to actively request breaks. The website was programmed using HTML, CSS (Skeleton framework) and JS. It is intended to allow human input in addition to real-world data (sensor data) since cognitive performance is also affected by individual regenerative capacity. The website is hosted using an Apache2 Web Server on the Raspberry Pi. It is the same Raspberry Pi which runs the Home Assistant instance. The website is available at: 192.168.1.135.80.
