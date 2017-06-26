@@ -10,7 +10,7 @@ The roles were initially defined based on the respective prior knowledge and cla
 
 ### Living Lab Process
 
-According to the principle “Build what you use. Use what you build” the project is part of a Living Lab Environment of the [Herman Hollerith Zentrum (HHZ)](http://www.hhz.de/) which aims to bundle different IoT projects created by students at HHZ intending to improve teaching and Llarning. This project was produced during the elective subject IoT and its [Hackathon in 2017](https://cdeck3r.github.io/2017-06-13-SCM-IoTHackathon/).
+According to the principle “Build what you use. Use what you build” the project is part of a Living Lab Environment of the [Herman Hollerith Zentrum (HHZ)](http://www.hhz.de/) which aims to bundle different IoT projects created by students at HHZ intending to improve teaching and learning. This project was produced during the elective subject IoT and its [Hackathon in 2017](https://cdeck3r.github.io/2017-06-13-SCM-IoTHackathon/).
 
 ### Development Method
 
