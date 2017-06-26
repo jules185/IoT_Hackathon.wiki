@@ -64,7 +64,7 @@ The lecturer dashboard was created in Home Assistant using available components,
 
 
 The dashboard consists of the following items:
-* brightness sensor in lux
+* Brightness sensor in lux
 * CO2 ratio in parts per million
 * Break switch: activate and deactivate hue light and see its color status (red, yellow, green)
 * Lecture switch: start and stop the lecture
