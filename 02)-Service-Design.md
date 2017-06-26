@@ -2,7 +2,7 @@ The initial idea of StayFocussed came up during an half hourly team brainstormin
 
 ### Value Proposition Canvas
 
-![Value Proposition Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/VPC.jpg)
+![Value Proposition Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/VPC.png)
 
 We identified the time between breaks as an important factor to improve concentration and learning, which is often forgotten by lecturers. This is proven by several researchers, here two examples:  
 * Atsunori Ariga, Alejandro Lleras. Brief and rare mental 'breaks' keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements. Cognition, 2011; DOI: 10.1016/j.cognition.2010.12.007
