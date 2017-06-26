@@ -10,6 +10,6 @@ This page describes how an ongoing development looks like and provides a complem
 * Separate Dashboard with UI
 * Geofencing: request location in Telegram to ensure that user is at HHZ
 * Create feed of user interactions from log files in Home Assistant Dashboard
-* Set password for home assistance dashboard
+* Set password for Home Assistance dashboard
 * Integrate a camera or a motion sensor to consider group work
 * Consider to change break duration according to total lecture time per day
