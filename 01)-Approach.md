@@ -14,8 +14,8 @@ According to the principle “Build what you use. Use what you build” the proj
 
 ### Development Method
 
-For the Hackathon we used an adjusted scrum approach. Forefront we defined the project goal, designed a Value Proposition Canvas, a Business Model Canvas and a business process. Based on this information we defined the user stories.
-The user stories were written into a Trello Board, which uses Kanban and the cards Backlog, To-Do, Work in Progress and Done. Additionally we created an information card containing supplementary resources.
+For the Hackathon we used an adjusted scrum approach. First of all, we defined the project goal, designed a Value Proposition Canvas, a Business Model Canvas and a business process. Based on this information we defined the user stories.
+These were written into a Trello Board, which uses Kanban and the cards Backlog, To-Do, Work in Progress and Done. Additionally, we created an information card containing supplementary resources.
 
 ![Trello Board](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Approach/Trello%20Board.png)
 
