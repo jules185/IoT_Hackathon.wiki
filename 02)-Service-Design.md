@@ -8,15 +8,15 @@ We identified the time between breaks as an important factor to improve concentr
 * Atsunori Ariga, Alejandro Lleras. Brief and rare mental 'breaks' keep you focused: Deactivation and reactivation of task goals preempt vigilance decrements. Cognition, 2011; DOI: 10.1016/j.cognition.2010.12.007
 * Huffington Post. You’ve Been Taking Breaks All Wrong. Here’s How To Do It Right. http://www.huffingtonpost.com/2013/12/19/youve-been-taking-breaks-_n_4453448.html
  
-Furthermore we monitor user mood, brightness and CO2 level of the room.
+Furthermore, we monitor user mood, brightness and CO2 level of the room.
 
 ### Business Model Canvas
 
-The finished product will be used at the HHZ. Nevertheless the service could be offered to other universities or companies as well. The Business Model Canvas describes how a possible business model based on the service could look like. Our Business Model Canvas explicitly focusses on HHZ.
+The finished product is intended to be used at HHZ. Nevertheless, the service could be offered to other universities or companies as well. The Business Model Canvas describes how a possible business model based on the service could look like. Our Business Model Canvas explicitly focusses on HHZ.
 
 ![Business Model Canvas](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/BMC.PNG)
 
-The following BPMN diagram describes the overall business process of the MVP. “Student registers” and the “Scoring Process” are modeled as subprocesses. Students have the ability to request a break via StayFocussed using a web page showing a button to request a break or a Telegram Bot. Lecturers can control the system via the Home Assistant Dashboard or the Telegram Bot.
+The following BPMN diagram describes the overall business process of the MVP. “Student registers” and the “Scoring Process” are modeled as subprocesses. Students have the ability to request a break using a web page showing a button to request a break or a Telegram Bot. Lecturers can control the system via the Home Assistant Dashboard or the Telegram Bot.
 
 ![BPMN Diagram](https://github.com/jules185/IoT_Hackathon/blob/master/Deliverables/Documentation/Service%20Design/BPMN.png)
 
