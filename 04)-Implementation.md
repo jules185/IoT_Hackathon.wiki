@@ -40,7 +40,7 @@ lecturemonitor:
 
 #### 4. Implement break request recognition
 
-Break requests are possible via Telegram bot and via a website. To track both sources, a “breakrequest” dummy switch in Home Assistant is used that can be toggled by sending a service request to the Home Assistant REST-API. This switch is hidden, so it can’t be toggled directly via Home Assistant. In case of the website input, the toggling is done with a button with underlying AJAX in Javascript:
+Break requests are possible via Telegram bot and via a website. To track both sources, a “breakrequest” dummy switch in Home Assistant is used that can be toggled by sending a service request to the Home Assistant REST-API. This switch is hidden, so it cannot be toggled directly via Home Assistant. In case of the website input, the toggling is done with a button with underlying AJAX in Javascript:
 ```javascript
 $.ajax({
     type: "POST",
@@ -72,7 +72,7 @@ The break score is calculated in Home Assistant ad hoc by checking different fac
 
 **Home Assistant:** Notifications are published to the Home Assistant dashboard at 192.168.1.135:8123 using the built-in notify component of Home Assistant. The user is presented a panel which contains information on call to actions and recommendations. Notifications are sent based on the priorly defined thresholds for the break score.
 
-**Telegram Bot Script:** Script checks the current values of the break score as well as the air quality and brightness sensors. If one of these values exceeds the defined limits (see “Scoring Metrics”) the script sends a corresponding update to the bot which will trigger the appropriate message to be sent to all users.
+**Telegram Bot Script:** The script checks the current values of the break score as well as the air quality and brightness sensors. If one of these values exceeds the defined limits (see “Scoring Metrics”) the script sends a corresponding update to the bot which will trigger the appropriate message to be sent to all users.
 >**Remark:** Though far from ideal, the approach of pulling the current status from Home Assistent every iteration (every 10-15 seconds) was necessary as Home Assistant proved unable to send a notification to a Telegram Bot (only to a single user with a distinct user id) and the time remaining in the hackathon was insufficient for implementing a MQTT-based approach.
 
 
